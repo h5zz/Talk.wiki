@@ -1,2 +1,6 @@
-# * * 1. 1. # # Welcome to the Talk wiki!
-初
+一、创建UI面板
+
+二、创建脚本
+
+
+三、代码块
